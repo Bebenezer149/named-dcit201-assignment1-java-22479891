@@ -2,7 +2,7 @@
 
 **Name:** Ebenezer Baidoo  
 **Student ID:** 22479891  
-**Public repository:** https://github.com/Bebenezer149/dcit201-assignment1-java-22479891
+**Public repository:** https://github.com/Bebenezer149/named-dcit201-assignment1-java-22479891
 
 Each question is in its own folder and can be compiled from inside that folder. Use JDK 16 or newer for Question 3 because it uses pattern matching with `instanceof`.
 
